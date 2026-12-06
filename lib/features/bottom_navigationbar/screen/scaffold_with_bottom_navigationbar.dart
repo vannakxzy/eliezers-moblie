@@ -91,7 +91,7 @@ class _ScaffoldWithNavBarScreenState extends BasePageBlocState<
   void _onNavigate(BottomTab bottomTab, TabsRouter tabsRouter) {
     final tabIndex = bottomTab.index;
     final token = LocalStorage.getStringValue(SharedPreferenceKeys.accessToken);
-    if (bottomTab == BottomTab.band &&
+    if (bottomTab == BottomTab.bible &&
         tabsRouter.activeIndex == bottomTab.index) {
       bloc.add(PressedHomeButtonEvent());
     }

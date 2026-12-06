@@ -22,7 +22,7 @@ class BibleBookVerseModel {
 
 extension BibleBookVerseModelToEntity on BibleBookVerseModel {
   BibleBookVerseEntity toEntity() => BibleBookVerseEntity(
-        id: id ?? '',
+        id: id ?? "",
         passage_id: passage_id ?? '',
         title: title ?? '',
       );

@@ -1,7 +1,6 @@
 import 'package:injectable/injectable.dart';
 import '../../../../app/base/usecase/base_use_case.dart';
 
-import '../../../../data/models/bible/bible_content_response_model.dart';
 import '../../../../data/models/bible/bible_passege_model.dart';
 import '../repository/bible_repository.dart';
 
@@ -20,9 +19,11 @@ class GetPassageBibleUsecase
 class GetPassageBibleParams {
   final int bibleId;
   final String passageId;
+  final String format;
 
   const GetPassageBibleParams({
     required this.bibleId,
     required this.passageId,
+    required this.format 
   });
 }

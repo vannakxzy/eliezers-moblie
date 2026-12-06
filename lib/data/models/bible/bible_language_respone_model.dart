@@ -9,9 +9,17 @@ part 'bible_language_respone_model.g.dart';
 class BibleLanguageResponeModel {
   BibleLanguageResponeModel({
     this.data = const [],
+    this.nextPageToken,
+    this.totalSize,
   });
 
   final List<BibleLanguageModel> data;
+
+  @JsonKey(name: 'next_page_token')
+  final String? nextPageToken;
+
+  @JsonKey(name: 'total_size')
+  final int? totalSize;
 
   factory BibleLanguageResponeModel.fromJson(
     Map<String, dynamic> json,

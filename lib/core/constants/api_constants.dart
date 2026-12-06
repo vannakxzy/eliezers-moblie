@@ -2,7 +2,7 @@
 
 class BaseUrls {
   BaseUrls._();
-  static const String baseUrl = 'http://192.168.3.224:8080';
+  static const String baseUrl = 'http://192.168.2.114:8080';
   static const String bibleUrl = 'https://api.youversion.com/v1';
   static const String musicUrl = 'https://music-api.example.com';
 }
@@ -160,4 +160,6 @@ class ApiEndpoints {
 
   static const bible = "/bibles/";
   static const bibleLanguange = "/languages";
+  static const bibleVersOfDay = "/verse-of-the-days";
+  static const bibleImage = "/images";
 }

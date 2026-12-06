@@ -23,14 +23,16 @@ class BibleRepositoryImpl implements BibleRepository{
   @override
   Future<BiblePassegeModel> getPassageBible(GetPassageBibleParams input) async {
     final respone = await _apiService.getPassageBible(
-        bibleIdPath: input.bibleId, passageIdPath: input.passageId);
-
+        bibleIdPath: input.bibleId,
+        passageIdPath: input.passageId,
+        format: input.format);
     return respone;
   }
 
   @override
-  Future<BibleLanguageResponeModel> getBibleLanguage() async {
-    final respone = await _apiService.getBiblelanguage();
+  Future<BibleLanguageResponeModel> getBibleLanguage(
+      BibleLanguageInput input) async {
+    final respone = await _apiService.getBiblelanguage(input);
     return respone;
   }
  

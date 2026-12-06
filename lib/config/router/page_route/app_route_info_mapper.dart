@@ -1,7 +1,6 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:injectable/injectable.dart';
 
-import '../../../features/bible/domain/entities/bible_content_entity.dart';
 import '../../../features/event/domain/entities/event_entity.dart';
 import '../../../features/musics/domain/entities/musics_entity.dart';
 import '../app_router.gr.dart';
@@ -119,7 +118,8 @@ class AppRouteInfoMapper extends BaseRouteInfoMapper {
         bibleBook: () =>
             BibleBookRoute(),
         editEvent: (EventEntity event) => EditEventRoute(event: event),
-        editMusic: (MusicsEntity music) => EditMusicRoute(muisc: music)
+        editMusic: (MusicsEntity music) => EditMusicRoute(muisc: music),
+        bibleLanguage: () => BibleLanguageRoute()
     );
   }
 }

@@ -12,7 +12,7 @@ class TabBarItem extends StatelessWidget {
       required this.onTap,
       required this.tabsRouter});
 
-  bool get isHomeTab => bottomTab == BottomTab.band;
+  bool get isHomeTab => bottomTab == BottomTab.bible;
   bool get isProfile => bottomTab == BottomTab.profile;
   // bool get isNotificationTab => bottomTab == BottomTab.notification;
 

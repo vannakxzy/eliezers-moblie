@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 
-import 'app_colors_constants.dart';
 
 // Material
 const EdgeInsets kTextFieldPadding =
@@ -18,6 +17,7 @@ const double kRadius = 4;
 const double kRadius2 = 8;
 const double kRadiusMax = 100;
 
+// ignore: constant_identifier_names
 const KDecoration = BoxDecoration(
     // gradient: LinearGradient(
     //   begin: Alignment.topCenter,

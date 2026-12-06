@@ -5,28 +5,22 @@ import 'package:moon_design/moon_design.dart';
 import '../../../config/router/app_router.gr.dart';
 
 enum BottomTab {
+ 
+  homeee(
+    icon: MoonIcons.generic_bookmark_24_regular,
+    activeIcon: MoonIcons.generic_bookmark_24_regular,
+    title: 'bible',
+  ),
+  bible(
+    icon: MoonIcons.generic_heart_24_regular,
+    activeIcon: MoonIcons.generic_heart_24_regular,
+    title: 'favorite',
+  ),
   events(
     icon: MoonIcons.time_calendar_success_24_regular,
     activeIcon: MoonIcons.time_calendar_success_24_regular,
     title: 'event',
   ),
-  band(
-    icon: MoonIcons.generic_bookmark_24_regular,
-    activeIcon: MoonIcons.generic_bookmark_24_regular,
-    title: 'bible',
-  ),
-  song(
-    icon: MoonIcons.media_music_24_regular,
-    activeIcon: MoonIcons.media_music_24_regular,
-    title: 'song',
-  ),
-
-  favorite(
-    icon: MoonIcons.generic_heart_24_regular,
-    activeIcon: MoonIcons.generic_heart_24_regular,
-    title: 'favorite',
-  ),
-
   profile(
     icon: MoonIcons.generic_user_24_regular,
     activeIcon: MoonIcons.generic_user_24_regular,
@@ -46,14 +40,13 @@ enum BottomTab {
 
   PageRouteInfo get route {
     switch (this) {
-      case band:
+      case homeee:
+        return HomeRoute();
+      case bible:
         return const BibleRoute();
-      case favorite:
-        return EventRoute();
       case events:
         return const EventRoute();
-      case BottomTab.song:
-        return MusicsRoute();
+    
       case profile:
         return ProfileRoute(userId: 0);
     }

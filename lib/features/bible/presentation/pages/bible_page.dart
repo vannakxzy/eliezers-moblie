@@ -106,7 +106,10 @@ final ScrollController _scrollController = ScrollController();
                                           Icon(MoonIcons.maps_world_24_regular),
                                     ),
                                     MoonButton.icon(
-                                      onTap: () {},
+                                      onTap: () {
+                                        appRoute
+                                            .push(AppRouteInfo.bibleLanguage());
+                                      },
                                       icon:
                                           Icon(MoonIcons.maps_world_24_regular),
                                     ),

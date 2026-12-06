@@ -72,53 +72,49 @@ class AppRouter extends RootStackRouter {
           transitionsBuilder: _pageTransition,
           durationInMilliseconds: 450,
         ),
-
         CustomRoute(
           page: CreateAccountRoute.page,
           transitionsBuilder: _pageTransition,
           durationInMilliseconds: 450,
         ),
-
         CustomRoute(
           page: SecurityLoginRoute.page,
           transitionsBuilder: _pageTransition,
           durationInMilliseconds: 450,
         ),
-
         CustomRoute(
           page: VerifyEmailCreateaccountRoute.page,
           transitionsBuilder: _pageTransition,
-          durationInMilliseconds: 450,
+          durationInMilliseconds: 450, 
         ),
-
         // Bible
         CustomRoute(
           page: BibleBookRoute.page,
           transitionsBuilder: _pageTransition,
           durationInMilliseconds: 450,
         ),
-
+        CustomRoute(
+          page: EventRoute.page,
+          transitionsBuilder: _pageTransition,
+          durationInMilliseconds: 450,
+        ),
         // Main navigation
         CustomRoute(
           page: ScaffoldWithNavBarRoute.page,
           transitionsBuilder: _pageTransition,
-          durationInMilliseconds: 450,
+          durationInMilliseconds: 450, 
           children: [
             CustomRoute(
-              page: EventRoute.page,
-              transitionsBuilder: _noTransition,
+                page: HomeRoute.page, transitionsBuilder: _noTransition
             ),
             CustomRoute(
-              page: MusicsRoute.page,
-              transitionsBuilder: _noTransition,
+                page: BibleRoute.page, transitionsBuilder: _noTransition
             ),
             CustomRoute(
-              page: ProfileRoute.page,
-              transitionsBuilder: _noTransition,
+                page: EventRoute.page, transitionsBuilder: _noTransition
             ),
             CustomRoute(
-              page: BibleRoute.page,
-              transitionsBuilder: _noTransition,
+                page: ProfileRoute.page, transitionsBuilder: _noTransition
             ),
           ],
         ),
@@ -145,6 +141,11 @@ class AppRouter extends RootStackRouter {
         // Music
         CustomRoute(
           page: EditMusicRoute.page,
+          transitionsBuilder: _pageTransition,
+          durationInMilliseconds: 450,
+        ),
+        CustomRoute(
+          page: BibleLanguageRoute.page,
           transitionsBuilder: _pageTransition,
           durationInMilliseconds: 450,
         ),

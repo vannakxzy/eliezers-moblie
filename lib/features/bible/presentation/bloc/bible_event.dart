@@ -23,3 +23,4 @@ class LoadBibleChapter extends BibleEvent with _$LoadBibleChapter {
   const factory LoadBibleChapter(int bibleIndex, int chapterIndex) =
       _LoadBibleChapter;
 }
+
